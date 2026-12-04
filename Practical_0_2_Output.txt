@@ -1,0 +1,28 @@
+Enter Rows and Columns of matrix A: 2 2
+Enter Rows and Columns of matrix B: 2 2
+Enter elements of matrix A:
+1 2
+3 4
+Enter elements of matrix B:
+5 6
+7 8
+
+Matrix A:
+1 2
+3 4
+
+Matrix B:
+5 6
+7 8
+
+A + B:
+6 8
+10 12
+
+A - B:
+-4 -4
+-4 -4
+
+A * B:
+19 22
+43 50
