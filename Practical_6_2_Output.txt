@@ -1,0 +1,6 @@
+Enter number of nodes: 4
+Enter values: 50 30 70 20
+
+Pre-order : 50 30 20 70
+In-order : 20 30 50 70
+Post-order : 20 30 70 50

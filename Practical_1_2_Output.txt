@@ -1,0 +1,25 @@
+--- STACK MENU ---
+1. PUSH
+2. POP
+3. PEEP
+4. CHANGE
+5. DISPLAY
+6. EXIT
+Enter your choice: 1
+Enter value to push: 10
+10 pushed onto stack
+
+Enter your choice: 1
+Enter value to push: 20
+20 pushed onto stack
+
+Enter your choice: 5
+Stack elements (top to bottom):
+20
+10
+
+Enter your choice: 2
+20 popped from stack
+
+Enter your choice: 6
+Exiting...

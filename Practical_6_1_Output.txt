@@ -1,0 +1,4 @@
+Enter number of nodes: 4
+Enter values: 50 30 70 20
+
+Binary Search Tree Created Successfully.
