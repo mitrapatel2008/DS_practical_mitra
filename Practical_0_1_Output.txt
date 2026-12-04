@@ -1,0 +1,7 @@
+Enter two numbers: 10 20
+
+Before any call: x=10, y=20
+Inside SwapByValue: a=20, b=10
+After call by value: x=10, y=20
+Inside SwapByReference: a=20, b=10
+After call by reference: x=20, y=10
