@@ -1,0 +1,4 @@
+Enter name: Rohan
+Enter age: 20
+
+Data Written Successfully.
